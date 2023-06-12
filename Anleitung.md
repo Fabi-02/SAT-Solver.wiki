@@ -1,4 +1,4 @@
-### SAT-Solver Anleitung
+# SAT-Solver Anleitung
 
 ## Grundaufbau
 
@@ -38,4 +38,14 @@ Mit einem Klick auf einen Knoten wird in einem Modal die KNF-Formel angezeigt. D
 Im Interaktionsgraph werden Verbindungen zwischen Variablen angezeigt. Wenn zwei Variablen gemeinsam in einer Klausel vorkommen, wird dabei eine Verbindung angezeigt. Dadurch werden die Abhängigkeiten der Variablen in der KNF-Formel angezeigt. Während des Lösungsvorganges werden die Knoten in einer Farbe angezeigt, welche der aktuellen Belegung der Variablen entspricht.
 
 Bei dem DPLL-Suchbaum und dem Interaktionsgraph kann beliebig gezoomt oder verschoben werden. Mit einem Klick auf das Icon in der linken oberen Ecke wird der Zoom und die Position zurückgesetzt. Zwischen den beiden Visualisierungsmethoden kann über den Knopf in der oberen rechten Ecke gewechselt werden.
+
+## Funktionen
+
+### Solver
+
+### N-Damen
+
+### Sudoku
+
+### Graphenfärbung
 
