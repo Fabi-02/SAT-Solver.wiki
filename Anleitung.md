@@ -1,5 +1,3 @@
-# SAT-Solver Anleitung
-
 ## Grundaufbau
 
 Die Applikation ist in vier verschiedene Tabs gegliedert:
@@ -43,9 +41,26 @@ Bei dem DPLL-Suchbaum und dem Interaktionsgraph kann beliebig gezoomt oder versc
 
 ### Solver
 
+Bei dem Solver Tab können eigene KNF-Formeln angegeben werden. Jedes Textfeld bzw. jede Zeile entspricht dabei einer Klausel. In einer Klausel werden die Literale mit einem Leerzeichen getrennt. Um für eine Negation wird das `-` Zeichen verwendet. Als Variable zugelassen sind alle Zeichen des Alphabets, Zahlen und Unterstriche.
+
+Mit den **Pfeiltasten** kann zwischen den verschiedenen Textfeldern navigiert werden, mit **Enter** kann ein neues Textfeld für eine weitere Klausel hinzugefügt werden. Um eine Klausel zu entfernen kann **Backspace** am am Anfang eines Textfeldes genutzt werden. Das Einfügen einer Formel aus der Zwischenablage funktioniert dabei auch über mehrere Zeilen, um mehrere Klauseln auf einmal hinzufügen zu können.
+
+Mit den Knopf links oberhalb der Eingaben kann zu einem normalen Textfeld gewechselt werden.
+
 ### N-Damen
+
+Bei dem N-Damen Problem wird ein Schachbrett der Größe NxN dargestellt. N kann dabei über einen Slider oberhalb des Schachbretts verändert werden. Dies funktioniert jedoch nur, wenn der Lösungsalgorithmus noch nicht gestartet worden ist.
+
+Auf dem Schachbrett werden die Damen je nach Variablenbelegung angezeigt. Wenn eine Variable Wahr ist, wird eine Dame in schwarz angezeigt, wenn sie Falsch ist in rot. Wenn die Variable noch nicht entschieden ist, wird keine Dame angezeigt.
 
 ### Sudoku
 
+Bei dem Sudoku wird eine 4x4 Sudoku-Feld dargestellt. Mit einem klick auf ein Feld wird dieses markiert. Nun kann eine Zahl auf der Tastatur eingegeben werden um das Feld vorzubelegen. Um eine Zahl wieder zu entfernen kann die Backspace Taste verwendet werden. Dies funktioniert jedoch nur, wenn der Lösungsalgorithmus noch nicht gestartet worden ist.
+
+Mit einem Slider kann dabei ein Verbose Modus aktiviert und deaktiviert werden. Ohne Verbose Modus werden nur die Zahlen in den Feldern angezeigt, welche von dem Lösungsalgorithmus als Wahr entschieden worden sind. Im Verbose Modus werden dabei auch noch die als Falsch entschiedenen Variablen in rot angezeigt.
+
 ### Graphenfärbung
 
+Bei der Graphenfärbung wird eine Graph in einer Stern Form angezeigt. Dabei ist das Ziel den Graphen mit drei Farben einzufärben.
+
+Bei N-Damen, Sudoku und der Graphenfärbung kann über einen Knopf in der linken unteren Ecke die zu dem Problem gehöhrende KNF-Formel in einem Modal angezeigt werden.
